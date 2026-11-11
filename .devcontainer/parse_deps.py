@@ -1,10 +1,14 @@
+#!/usr/bin/env python3
+
 import yaml
 from pathlib import Path
+import argparse
 
-exclude = ["python",
-           "jupyterlab",
-           "notebook",
-           "voila"]
+exclude = ["python"]
+
+exclude.extend(["jupyterlab",
+                "notebook",
+                 "voila"])
 
 env_file = Path(__file__).parent / "environment.yml"
 with open(env_file) as yf:

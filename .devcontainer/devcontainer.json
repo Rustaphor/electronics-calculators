@@ -26,13 +26,15 @@
 				// "ms-python.black-formatter",
 				"charliermarsh.ruff",
                 "mads-hartmann.bash-ide-vscode",
-				
+			
 				// Markdown instruments
 				"yzhang.markdown-all-in-one",
 				"streetsidesoftware.code-spell-checker"
             ],
 		    "settings": {
 				"notebook.formatOnSave.enabled": true,
+				"python-envs.defaultEnvManager": "ms-python.python:conda",		// Only for Docker images based on `quay.io/jupyter/...`
+    			"python-envs.defaultPackageManager": "ms-python.python:conda",	// Only for Docker images based on `quay.io/jupyter/...`
 				"[python]": {
 					"editor.formatOnSave": true,
 					"editor.defaultFormatter": "ms-python.autopep8"

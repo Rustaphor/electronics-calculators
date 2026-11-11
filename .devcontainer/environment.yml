@@ -4,14 +4,14 @@ channels:
  - conda-forge
  - defaults
 dependencies:
-- python
-- numpy
-- scipy
-- matplotlib
-- ipywidgets
-- holoviews
-- pandas
-- python-dotenv
-- jupyterlab
-- notebook
-- voila
+ - python
+ - numpy
+ - scipy
+ - matplotlib
+ - ipywidgets
+ - holoviews
+ - pandas
+ - python-dotenv
+ - jupyterlab
+ - notebook
+ - voila

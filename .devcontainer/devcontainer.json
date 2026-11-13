@@ -24,21 +24,30 @@
 				"ms-toolsai.jupyter",
 				"ms-python.autopep8",
 				// "ms-python.black-formatter",
-				"charliermarsh.ruff",
+				// "charliermarsh.ruff",
                 "mads-hartmann.bash-ide-vscode",
 			
 				// Markdown instruments
 				"yzhang.markdown-all-in-one",
-				"streetsidesoftware.code-spell-checker"
+
+				// Russian Spell checker
+				"streetsidesoftware.code-spell-checker-russian"
             ],
 		    "settings": {
+				"python-envs.defaultEnvManager": "ms-python.python:conda",		// For Docker images only (based on `quay.io/jupyter/...`)
+    			"python-envs.defaultPackageManager": "ms-python.python:conda",	// For Docker images only (based on `quay.io/jupyter/...`)
 				"notebook.formatOnSave.enabled": true,
-				"python-envs.defaultEnvManager": "ms-python.python:conda",		// Only for Docker images based on `quay.io/jupyter/...`
-    			"python-envs.defaultPackageManager": "ms-python.python:conda",	// Only for Docker images based on `quay.io/jupyter/...`
 				"[python]": {
 					"editor.formatOnSave": true,
 					"editor.defaultFormatter": "ms-python.autopep8"
-				}
+				},
+			    "[markdown]": {
+    			    "editor.formatOnSave": true,
+        			"editor.codeActionsOnSave": {
+            			"source.fixAll.markdownlint": "always"
+        			}
+    			},
+				"cSpell.language": "en,ru-RU"	// Add Russian language to Spell Checker
       		}
         }
 	}

@@ -7,11 +7,14 @@ dependencies:
  - python
  - numpy
  - scipy
+ - sympy
  - matplotlib
  - ipywidgets
  - holoviews
  - pandas
  - python-dotenv
+ - tiktoken
  - jupyterlab
  - notebook
  - voila
+ - pint

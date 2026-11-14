@@ -1,3 +1,4 @@
+# Jupyter Docker Image. See https://github.com/jupyter/docker-stacks
 ARG CODE_VERSION=2026-07-28
 FROM quay.io/jupyter/scipy-notebook:${CODE_VERSION} AS jupyter
 LABEL org.opencontainers.image.authors="markoni48@yandex.ru"
